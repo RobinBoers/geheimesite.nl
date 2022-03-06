@@ -8,6 +8,8 @@
 
         <link rel="stylesheet" href="/css/main.css" />
         <script defer src="/js/menu.js"></script>
+
+        <link rel="alternate" hreflang="en" href="https://geheimesite.nl/en/index.php" />
     </head>
     <body>
         <a class="skip-nav" href="#content">Skip navigation</a>
@@ -19,7 +21,7 @@
                     <li class="selected">Home</li>
                     <li><a href="/over-mij.php">Over mij</a></li>
                     <li><a href="/projecten.php">Projecten</a></li>
-                    <li><a href="/blog.php">Blog</a></li>
+                    <li><a href="https://blog.geheimesite.nl">Blog</a></li>
                     <li><a href="https://github.com/RobinBoers">Github</a></li>
                 </ul>
             </nav>
@@ -33,6 +35,8 @@
                     <p>Ik ben webdesigner, PHP programmeur en tiener. Ik ben 15 jaar oud en ik woon in Maassluis. Welkom op mijn website! Dit is zeg maar een soort van mijn persoonlijke speeltuin. Ik plaats hier mijn projecten zoals games, websites en apps. <!--Je vind sinds kort hier ook mijn blog, al kan je het ook nog steeds op Blogger vinden.--></p>
 
                     <p>Wil je meer over mij weten? Check dan de <a href="/over-mij.php">over mij</a> pagina. Als je mijn projecten wil zien kan je op de <a href="/projecten.php">projecten</a> page kijken. Als je vooral geinterreseerd in de code bent, check dan mijn <a href="https://github.com/RobinBoers">GitHub profiel</a>.</p>
+
+                    <p><a href="en" hreflang="en">WTF, I only speak english</a></p>
 
                     <!-- Hidden metadata for IndieWeb -->
                     <p class="u-note hidden">
@@ -57,24 +61,24 @@
                             <img src="https://img.shields.io/badge/GitHub-333333?style=for-the-badge&logo=github" />
                         </a>
                     </li>
-                    <!-- <li class="inline list-none">
+                    <li class="inline list-none">
                         <a class="no-underline button ml-1" href="https://discord.gg/DPtKK3UREu">
                             <img src="https://img.shields.io/discord/712265706132996210?color=7289DA&label=%20&logo=discord&logoColor=white&style=for-the-badge">
                         </a>
-                    </li> -->
+                    </li>
                     <li class="inline list-none">
                         <a class="no-underline button ml-1" href="https://www.linkedin.com/in/robin-boers-b18691229/" rel="me">
                             <img src="https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin" />
                         </a>
                     </li>
                     <li class="inline list-none">
-                        <a class="no-underline button ml-1" href="https://nindo.geheimesite.nl/user/crzywebdev" rel="me">
-                            <img src="https://img.shields.io/badge/crzywebdev-blueviolet?style=for-the-badge&logo=elixir" />
+                        <a class="no-underline button ml-1" href="https://micro.blog/Robijntje" rel="me">
+                            <img src="https://img.shields.io/badge/robijntje-ff8800?style=for-the-badge&logo=micro.blog&logoColor=white" />
                         </a>
                     </li>
                     <li class="inline list-none">
-                        <a class="no-underline button ml-1" href="https://webdevelopment-en-meer.blogspot.com" rel="me">
-                            <img src="https://img.shields.io/badge/Webdevelopment--En--Meer-orange?style=for-the-badge&logo=blogger&logoColor=white" />
+                        <a class="no-underline button ml-1" href="https://www.twitch.tv/Rob1jntje" rel="me">
+                            <img src="https://img.shields.io/badge/Rob1jntje-blueviolet?style=for-the-badge&logo=twitch&logoColor=white" />
                         </a>
                     </li>
                     <li class="inline list-none">
@@ -82,6 +86,11 @@
                             <img src="https://img.shields.io/badge/Rob1jntje-FA5C5C?style=for-the-badge&logoColor=white&logo=itch.io" />
                         </a>
                     </li>
+                    <!-- <li class="inline list-none">
+                        <a class="no-underline button ml-1" href="https://stackoverflow.com/users/12782055/robinboers" rel="me">
+                            <img src="https://img.shields.io/badge/RobinBoers-f48225?style=for-the-badge&logo=stackoverflow&logoColor=white" />
+                        </a>
+                    </li> -->
                     <li class="inline list-none">
                         <a class="no-underline button ml-1" href="https://reddit.com/u/Robijntje22" rel="me">
                                 <img src="https://img.shields.io/badge/-u%2FRobijntje22-%23FF4500?style=for-the-badge&logoColor=white&logo=reddit" />
