@@ -1,9 +1,6 @@
 type: static
 cluster: dupunk.to
 services:
-- name: priv
-  src: priv/*.tpl
-  target: ftp.dupunkto.org
 - name: geheimesite.nl
   src: dist/geheimesite.nl
   exclude:
