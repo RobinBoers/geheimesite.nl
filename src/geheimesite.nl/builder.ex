@@ -44,6 +44,10 @@ defmodule Personal do
     end
   end
 
+  @dotenv source(".env.eex")
+  @external_resource @dotenv
+  File.write!(target(@dotenv), EEx.eval_file(@dotenv))
+
   for path <- glob("*.txt"), Path.basename(path) != "robots.txt" do
     @external_resource path
     @dest target(path)
