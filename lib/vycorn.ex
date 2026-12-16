@@ -46,8 +46,7 @@ defmodule Vycorn do
             out_dir: Path.dirname(bundle),
             start_module: module,
             extra_beams: [beam],
-            treeshake: true,
-            keep: [Signo.StdLib, Signo.SpecialForms]
+            treeshake: [keep: [Signo.StdLib, Signo.SpecialForms]]
           )
         end)
 

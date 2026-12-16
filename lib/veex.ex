@@ -77,10 +77,8 @@ defmodule VEEx do
             line: 1
           )
         else
-          EEx.compile_string(source,
-            engine: Phoenix.LiveView.TagEngine,
+          Phoenix.LiveView.TagEngine.compile(source,
             file: unquote(path),
-            source: source,
             tag_handler: Phoenix.LiveView.HTMLEngine,
             caller: __ENV__
           )

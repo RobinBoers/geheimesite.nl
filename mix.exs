@@ -23,8 +23,8 @@ defmodule Vygotsky.MixProject do
 
   defp deps do
     [
-      {:req, "~> 0.5.16"},
-      {:mdex, "~> 0.10.0"},
+      {:req, "~> 0.7.5"},
+      {:mdex, "~> 0.15.2"},
       {:html_entities, "~> 0.5.2"},
       {:yaml_elixir, "~> 2.12"},
       {:phoenix_live_view, "~> 1.1"},
