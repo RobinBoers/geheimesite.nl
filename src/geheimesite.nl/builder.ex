@@ -25,9 +25,19 @@ defmodule Personal do
   end
 
   # Same goes for the blog feeds.
-  async path <- glob("*.{xml,json,txt}.eex"), load: [Blog, Git] do
+  async path <- glob("*.{xml,json}.eex"), load: [Blog, Git] do
     File.write!(target(path), VEEx.render_template!(path))
   end
+
+  @security source("security.txt.eex")
+  @external_resource @security
+
+  signed =
+    @security
+    |> VEEx.render_template!()
+    |> PGP.sign!(config!(:author, :gpg))
+
+  File.write!(target(@security), signed)
 
   # Rebuild this module if one of these templates change.
   @entry_layout Application.app_dir(:vygotsky, "lib/layouts/entry.html.heex")

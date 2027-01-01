@@ -11,7 +11,8 @@ config :vygotsky, :blog,
 
 config :vygotsky, :author,
   name: "Robin Boers",
-  email: "webmaster@roblog.nl"
+  email: "webmaster@geheimesite.nl",
+  gpg: "2F75EE28DF70854EE34F180566510931171F8B93"
 
 config :vygotsky, shortcodes: %{
   "(TM)" => "™",

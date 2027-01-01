@@ -28,3 +28,7 @@ services:
   - robots.txt
 - name: nm.geheimesite.nl
   src: dist/nm.geheimesite.nl
+- name: keys.geheimesite.nl
+  src: dist/keys.geheimesite.nl
+  exclude:
+  - 11networks
