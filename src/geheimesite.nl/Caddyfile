@@ -1,6 +1,6 @@
 route {
   @personal {
-    host roblog.nl scatterbrain.nl geheimesite.nl robin.is.enorm.moe
+    host geheimesite.nl roblog.nl scatterbrain.nl robin.is.enorm.moe
   }
 
   handle @personal {
