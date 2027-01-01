@@ -74,6 +74,9 @@ blockquote {
   color: light-dark(#666, #999);
 }
 
+/* Fix sizing of monospace fonts */
+code { font-size: 0.8em }
+
 /* Code blocks */
 pre:has(code:not([class="language-mermaid"])) {
   background: #cbcbcb;
