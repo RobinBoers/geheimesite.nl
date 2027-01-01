@@ -3,11 +3,13 @@
   <head>
     <.head title="Friends :love:" {assigns} />
 
-    <style>
+    <.style {assigns}>
       p { max-width: 754px }
       a { text-decoration: none !important }
       img { image-rendering: pixelated }
-    </style>
+
+      .right { display: block; float: right }
+    </.style>
   </head>
   <body>
     <.nav {assigns} />
@@ -190,7 +192,7 @@
       </p>
 
       <p>
-        <a style="display: block; float: right" href="//gossipsweb.net">
+        <a class="right" href="//gossipsweb.net">
           <img
             src="/images/buttons/madewithhands.jpg"
             alt="This website was made with hands."

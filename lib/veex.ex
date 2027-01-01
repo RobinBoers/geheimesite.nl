@@ -77,7 +77,9 @@ defmodule VEEx do
             line: 1
           )
         else
-          Phoenix.LiveView.TagEngine.compile(source,
+          source
+          |> unquote(__MODULE__).preserve_braces()
+          |> Phoenix.LiveView.TagEngine.compile(
             file: unquote(path),
             tag_handler: Phoenix.LiveView.HTMLEngine,
             caller: __ENV__
@@ -158,6 +160,11 @@ defmodule VEEx do
       [_, yaml, rest] -> {YAML.parse!(yaml), rest}
       _ -> {%{}, content}
     end
+  end
+
+  @doc false
+  def preserve_braces(source) do
+    String.replace(source, ~r/<\.(style|script)\b/, "\\0 phx-no-curly-interpolation")
   end
 
   @doc false

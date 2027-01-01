@@ -2,6 +2,16 @@
 <html lang="en">
   <head>
     <.head title="Blogroll" {assigns} />
+    <.style {assigns}>
+      .opml {
+        font-size: 0.9em;
+        margin-bottom: 2.5em;
+      }
+
+      .opml small {
+        margin-left: 0.5em;
+      }
+    </.style>
   </head>
   <body>
     <.nav {assigns} />
@@ -17,9 +27,9 @@
         There's also an OPML file containing the RSS feeds that I'm subscribed too:
       </p>
 
-      <p style="font-size: 0.9em; margin-bottom: 2.5em">
+      <p class="opml">
         <a class="button" href="//api.geheimesite.nl/feeds" download>Download</a>
-        <small style="margin-left: 0.5em">(Last updated <time datetime={DateTime.to_iso8601(@now)}>{Calendar.strftime(@now, "%Y-%m")}</time>)</small>
+        <small>(Last updated <time datetime={DateTime.to_iso8601(@now)}>{Calendar.strftime(@now, "%Y-%m")}</time>)</small>
       </p>
 
       <%=

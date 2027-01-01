@@ -4,6 +4,8 @@ route {
   }
 
   handle @personal {
+    header Content-Security-Policy "default-src 'self'; script-src 'self' https://api.geheimesite.nl {file./var/www/static/geheimesite.nl/Caddyhashes/script}; style-src 'self' https://cdn.geheimesite.nl https://fonts.bunny.net {file./var/www/static/geheimesite.nl/Caddyhashes/style}; font-src https://cdn.geheimesite.nl https://fonts.bunny.net; img-src 'self' https://cdn.geheimesite.nl; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
+
     # Quite effective spam protection
     redir /contact mailto:axcelott@roblog.nl?{query} permanent
 
@@ -60,6 +62,7 @@ route {
     redir /the-archives https://classic.geheimesite.nl temporary
 
     handle /r/place* {
+      header -Content-Security-Policy
       reverse_proxy rplace:80
     }
 

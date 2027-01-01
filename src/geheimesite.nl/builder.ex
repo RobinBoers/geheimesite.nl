@@ -115,4 +115,10 @@ defmodule Personal do
     @dest target("#{code}.html")
     File.write!(@dest, VEEx.render_layout!(:bsod, "", %{code: code}))
   end
+
+  [@dist, "Caddyhashes"] |> Path.join() |> File.mkdir_p!()
+
+  for tag <- ["style", "script"] do
+    File.write!(target(["Caddyhashes", tag], basename: false), Vygotsky.CSP.hashes(tag, @host))
+  end
 end

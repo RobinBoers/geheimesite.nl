@@ -3,7 +3,7 @@
   <head>
     <.head title={config!(:blog, :title)} {assigns} />
 
-    <style>
+    <.style {assigns}>
       .favorite {
         position: relative;
 
@@ -41,7 +41,7 @@
       tbody tr:first-child td {
         padding-top: .45em;
       }
-    </style>
+    </.style>
   </head>
   <body>
     <.nav {assigns} />

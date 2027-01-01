@@ -176,7 +176,7 @@ defmodule Vygotsky do
   # During a compilations, freshly-compiled modules live in the compiler's
   # memory and aren't visible to other processes. This forces critical rendering
   # modules to get loaded before a tasks tries to use them.
-  @runtime_modules [XML, YAML, Smartypants, BibTeX, VEEx, Vygotsky, Vygotsky.CoreComponents]
+  @runtime_modules [XML, YAML, Smartypants, BibTeX, VEEx, Vygotsky, Vygotsky.CSP, Vygotsky.CoreComponents]
 
   def __ensure_runtime__(extra \\ []) do
     Enum.each(@runtime_modules ++ extra, &Code.ensure_compiled!/1)
