@@ -7,6 +7,7 @@ defmodule CDN do
 
   stylesheets =
     for path <- glob("*.css") do
+      @external_resource path
       {path, register_dependencies!(path)}
     end
 
