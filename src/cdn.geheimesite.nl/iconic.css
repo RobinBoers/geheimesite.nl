@@ -235,3 +235,8 @@ header .sigma {
 th .sigma {
   font-weight: unset;
 }
+
+/* Minor formatting things */
+.requirements {
+  font-size: 0.9em;
+}

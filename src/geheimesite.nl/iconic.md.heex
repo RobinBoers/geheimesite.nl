@@ -703,7 +703,7 @@ Other than that, another way to test the language would be teaching it to friend
 
 Our goal was to create a complete, consistent language from scratch for spoken and written communication. If we take a look at our original design constraints from the program of requirements:
 
-<ul style="font-size: 0.9em">
+<ul class="requirements">
     <li>Phonetic: a single phoneme corresponds to a single grapheme and vice versa.</li>
     <li>No irregular verbs, and a single way to conjugate all verbs.</li>
     <li>Likewise, a single way to pluralise all words.</li>
@@ -5619,54 +5619,4 @@ Omniglot. <https://omniglot.com>
 ![Honden of katten?](//cdn.geheimesite.nl/images/iconic/survey2.png)
 
 <!-- Progressive enhancement: on supporting browsers, the font sizing of certain letters will be slightly tweaked -->
-<script type="text/javascript" defer>
-  function wrapCharacter(char, className) {
-    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null, false);
-
-    const nodes = [];
-    while (walker.nextNode()) {
-      nodes.push(walker.currentNode);
-    }
-
-    for(const node of nodes) {
-      if (node.nodeValue.includes(char)) {
-        const frag = document.createDocumentFragment();
-        for (const ch of node.nodeValue) {
-          if (ch === char) {
-            const span = document.createElement("span");
-            span.className = className;
-            span.textContent = ch;
-            frag.appendChild(span);
-          } else {
-            frag.appendChild(document.createTextNode(ch));
-          }
-        }
-        node.parentNode.replaceChild(frag, node);
-      }
-    }
-  }
-
-  function replaceCharacter(searchChar, replacement) {
-    const walker = document.createTreeWalker(
-      document.body,
-      NodeFilter.SHOW_TEXT,
-      null,
-      false
-    );
-
-    const nodes = [];
-    while (walker.nextNode()) {
-      nodes.push(walker.currentNode);
-    }
-
-    for (const node of nodes) {
-      if (node.nodeValue.includes(searchChar)) {
-        node.nodeValue = node.nodeValue.split(searchChar).join(replacement);
-      }
-    }
-  }
-
-  wrapCharacter("Σ", "sigma");
-  wrapCharacter("θ", "theta");
-  replaceCharacter("ţ", "x");
-</script>
+<script src="//api.geheimesite.nl/le-iconic.js" defer></script>
