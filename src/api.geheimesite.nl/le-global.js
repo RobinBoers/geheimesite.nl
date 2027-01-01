@@ -12,9 +12,9 @@
 
   if (document.querySelector("#le-global")) return;
 
-  const style = document.createElement("style");
+  const styles = new CSSStyleSheet();
 
-  style.textContent = `
+  styles.replaceSync(`
     #le-global {
       color: currentColor;
       position: absolute;
@@ -34,13 +34,13 @@
       fill: currentColor;
       stroke: none !important;
     }
-  `;
+  `);
 
   const href = location.hostname == "nm.geheimesite.nl"
     ? "https://geheimesite.nl"
     : "https://nm.geheimesite.nl";
 
-  document.head.append(style);
+  document.adoptedStyleSheets.push(styles);
   body.insertAdjacentHTML("afterbegin", `
     <a id="le-global" href="${href}">
       <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 16 16" shape-rendering="crispEdges">
