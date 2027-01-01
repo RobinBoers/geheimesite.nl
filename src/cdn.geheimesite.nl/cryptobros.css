@@ -78,6 +78,10 @@ hr {
   padding: 2em;
 }
 
+footer {
+  text-align: right;
+}
+
 details {
   margin-left: 0.5em;
   padding: 0.5em;
