@@ -1,4 +1,5 @@
 Contact: https://geheimesite.nl/contact
 Canonical: https://geheimesite.nl/security.txt
+Encryption: https://keys.geheimesite.nl/gpg
 Expires: <%= DateTime.utc_now(:second) |> DateTime.shift(month: 6) |> DateTime.to_iso8601() %>
 Preferred-Languages: nl,en
