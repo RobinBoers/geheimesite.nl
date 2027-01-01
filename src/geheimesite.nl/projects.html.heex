@@ -3,7 +3,7 @@
   <head>
     <.head title="Projects" {assigns} />
 
-    <style>
+    <.style {assigns}>
       .grid {
         gap: 0.5em;
         margin-top: 3.05263em;
@@ -50,7 +50,11 @@
           grid-template-columns: repeat(4, 1fr);
         }
       }
-    </style>
+
+      .webdesign {
+        margin-top: 2em;
+      }
+    </.style>
   </head>
   <body>
     <.nav {assigns} />
@@ -101,7 +105,7 @@
         </li>
       </ul>
 
-      <h2 style="margin-top: 2em">Webdesign</h2>
+      <h2 class="webdesign">Webdesign</h2>
 
       <p>
         I build websites for people and organisations as an independent webdesigner and developer.

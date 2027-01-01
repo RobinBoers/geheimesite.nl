@@ -3,9 +3,10 @@
   <head>
     <.head title="Privacy" {assigns} />
 
-    <style>
+    <.style {assigns}>
       textarea {
         box-sizing: border-box;
+        resize: none;
       }
       .buttons {
         margin-top: 0;
@@ -15,7 +16,7 @@
       .store {
         margin-right: auto;
       }
-    </style>
+    </.style>
   </head>
   <body>
     <.nav {assigns} />
@@ -38,7 +39,7 @@
           Unfortunately, this requires JavaScript.
         </noscript>
 
-        <label>Enter your personal information: <textarea style="resize: none"></textarea></label>
+        <label>Enter your personal information: <textarea></textarea></label>
 
         <p class="buttons">
           <button class="store">Store</button>
@@ -48,7 +49,7 @@
       </section>
     </main>
 
-    <script>
+    <.script {assigns}>
       const storeInformation = (e) => {
         let merged;
 
@@ -105,7 +106,7 @@
       document.querySelector(".delete").addEventListener("click", deleteInformation);
 
       maybeShowDownloadButton();
-    </script>
+    </.script>
 
     <footer class="page-footer">
       <.footer />
